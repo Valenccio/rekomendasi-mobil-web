@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Eksplorasi Data - Mobil Bekas</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1> Dashboard Data Mobil Bekas</h1>
+      <p>Ringkasan distribusi data: merk, segmen, kota, tren harga, dan kilometer.</p>
+      <p class="muted"><a href="index.html" style="color:#fff;">← Kembali ke Rekomendasi</a></p>
+    </header>
+
+    <section id="kpis" class="kpis hidden"></section>
+
+    <div class="cards">
+      <div class="card">
+        <div class="title">Distribusi Segmen</div>
+        <div id="chart_segmen"></div>
+      </div>
+      <div class="card">
+        <div class="title">Top 10 Merk</div>
+        <div id="chart_merk"></div>
+      </div>
+      <div class="card">
+        <div class="title">Top 10 Kota</div>
+        <div id="chart_kota"></div>
+      </div>
+      <div class="card">
+        <div class="title">Tren Rata-rata Harga per Tahun</div>
+        <div id="chart_year"></div>
+      </div>
+      <div class="card" style="grid-column:1/-1">
+        <div class="title">Distribusi Kilometer (bin 10.000)</div>
+        <div id="chart_km"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="explore.js"></script>
+</body>
+</html>

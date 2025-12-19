@@ -1,0 +1,33 @@
+:root{
+  --bg:#0f1117; --card:#1e2227; --card2:#141820; --border:rgba(255,255,255,.08);
+  --text:#fff; --muted:rgba(255,255,255,.72); --accent:#6ee7b7;
+}
+*{box-sizing:border-box;font-family:system-ui, -apple-system, Segoe UI, Roboto, Arial;}
+body{margin:0;background:var(--bg);color:var(--text);}
+.container{max-width:1100px;margin:0 auto;padding:28px 18px;}
+.hero{background:linear-gradient(135deg, rgba(12,18,28,.95), rgba(33,42,62,.95));
+  padding:18px;border-radius:16px;border:1px solid var(--border);box-shadow:0 14px 35px rgba(0,0,0,.28);}
+.hero h1{margin:0 0 8px 0;}
+.hero p{margin:0;color:var(--muted);}
+
+.panel{margin-top:16px;background:var(--card);padding:16px;border-radius:16px;border:1px solid var(--border);}
+.panel h2{margin:0 0 10px 0;}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+label{display:flex;flex-direction:column;font-size:13px;color:var(--muted);}
+input{margin-top:6px;padding:10px;border-radius:12px;border:1px solid var(--border);background:var(--card2);color:var(--text);}
+.checks{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0;}
+button{padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:#2b3342;color:#fff;cursor:pointer;}
+button:hover{opacity:.95}
+.muted{color:var(--muted);}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px;}
+.kpi{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:12px;}
+.kpi .v{font-size:22px;font-weight:800;margin-top:2px;}
+.hidden{display:none;}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px;}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:14px;}
+.title{font-weight:900;}
+.price{font-size:22px;font-weight:900;margin:8px 0;}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;}
+.chip{border:1px solid var(--border);background:rgba(255,255,255,.06);padding:6px 10px;border-radius:999px;font-size:12px;color:var(--muted);}
+.good{color:var(--accent);font-weight:800;}
+@media(max-width:900px){ .grid{grid-template-columns:1fr 1fr;} .cards{grid-template-columns:1fr;} .kpis{grid-template-columns:1fr 1fr;} }

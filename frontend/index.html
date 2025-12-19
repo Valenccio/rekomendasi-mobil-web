@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Rekomendasi Mobil Bekas</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1> Rekomendasi Mobil Bekas</h1>
+      <p>Masukkan budget & filter, lalu sistem meranking mobil paling cocok (prediksi harga + skor).</p>
+    </header>
+
+    <section class="panel">
+      <h2>Filter</h2>
+      <div class="grid">
+        <label>Budget (juta)
+          <input id="budget" type="number" value="150" min="10" step="5"/>
+        </label>
+        <label>Top-N
+          <input id="top_n" type="number" value="8" min="3" max="20"/>
+        </label>
+        <label>Merk
+          <input id="merk" placeholder="Semua / Toyota / Honda"/>
+        </label>
+        <label>Segmen
+          <input id="segmen" placeholder="Semua / SUV / MPV / City Car"/>
+        </label>
+        <label>Transmisi
+          <input id="transmisi" placeholder="Semua / AT / MT / CVT"/>
+        </label>
+        <label>Bahan bakar
+          <input id="bahan_bakar" placeholder="Semua / Bensin / Diesel"/>
+        </label>
+        <label>Kota
+          <input id="kota" placeholder="Semua / Jakarta / Bandung"/>
+        </label>
+        <label>Tahun min
+          <input id="tahun_min" type="number" placeholder="2015"/>
+        </label>
+        <label>Tahun max
+          <input id="tahun_max" type="number" placeholder="2023"/>
+        </label>
+        <label>KM min
+          <input id="km_min" type="number" placeholder="0"/>
+        </label>
+        <label>KM max
+          <input id="km_max" type="number" placeholder="150000"/>
+        </label>
+      </div>
+
+      <div class="checks">
+        <label><input id="tanpa_banjir" type="checkbox" checked/> Bukan bekas banjir</label>
+        <label><input id="tanpa_tabrak" type="checkbox" checked/> Bukan bekas tabrak</label>
+        <label><input id="pajak_hidup_only" type="checkbox"/> Pajak hidup saja</label>
+      </div>
+
+      <button id="btn">Cari Rekomendasi</button>
+      <p class="muted"><a href="explore.html" style="color:#fff;"> Buka Dashboard Data</a></p>
+      <p id="msg" class="muted"></p>
+    </section>
+
+    <section id="kpis" class="kpis hidden"></section>
+    <section id="cards" class="cards"></section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
